@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#22242b">
+  <meta name="description" content="Noora Alkbeehin konetekniikan portfolio: CAD-mallinnusta SolidWorksilla ja teknistä suunnittelua.">
+  <title>Noora Alkbeeh - Konetekniikan portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='11' fill='%2322242b'/%3E%3Cpath d='M13 49V15l25 34V15M50 49V15' fill='none' stroke='%23d8a9bb' stroke-width='5' stroke-linecap='square' stroke-linejoin='miter'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <a class="skip" href="#sisalto">Siirry sisältöön</a>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#alku" aria-label="Noora Alkbeeh, etusivulle"><span class="brand-mark" aria-hidden="true">NA</span><span>Noora Alkbeeh</span></a>
+      <nav aria-label="Päävalikko">
+        <a href="#mallit">3D-mallit</a>
+        <a href="#minusta">Minusta</a>
+        <a href="#kokemus">Kokemus</a>
+      </nav>
+    </header>
+    <main id="sisalto">
+      <section class="hero" id="alku" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow">Konetekniikka · LAB AMK · Lahti</span>
+          <h1 id="hero-title">Ideasta <em>tekeillä.</em></h1>
+          <p class="hero-intro">Olen Noora, konetekniikan opiskelija. Opettelen suunnittelemaan, piirtämään ja rakentamaan asioita, joilla on oikea tarkoitus. Tähän portfolioon kokoan työn jäljet matkan varrelta.</p>
+          <div class="hero-actions">
+            <a class="button" href="#mallit">Katso 3D-mallit <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#minusta">Tutustu minuun</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-top"><span>Työpäiväkirja</span></div>
+          <div class="art-main"><span class="orbit one"></span><span class="orbit two"></span><span class="orbit three"></span><span class="axis"></span><span class="monogram">NA</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="mallit" aria-labelledby="models-title">
+        <div class="section-head">
+          <div><span class="eyebrow">01 / CAD &amp; SolidWorks</span><h2 id="models-title">3D-mallit</h2></div>
+          <p class="section-note">Vie hiiri laatikon päälle avataksesi 3D-mallin, tai klikkaa lukitaksesi sen auki.</p>
+        </div>
+
+        <div class="hover-stage">
+          <div class="hover-boxes" role="region" aria-label="3D-mallilaatikot">
+            <article class="hover-box">
+              <button type="button" class="hover-box-trigger" aria-expanded="false">
+                <span class="box-kicker">01</span>
+                <h3 class="box-title">Lohikäärmepinsetit</h3>
+                <span class="box-hint">Avaa 3D ↗</span>
+              </button>
+              <div class="hover-box-content">
+                <model-viewer id="m1" src="models/PinsettiTRY2.glb" alt="Lohikäärmeen muotoiset pinsetit, 3D-malli" camera-controls auto-rotate rotation-per-second="18deg" environment-image="neutral" exposure="1.1" shadow-intensity="1" touch-action="pan-y"></model-viewer>
+
+                <p>Mallinnettu SolidWorksilla vapaamuotoisia kaaria hyödyntäen.</p>
+                <div class="project-meta"><span>SolidWorks</span><span>Spline &amp; Mirror</span><span>Oma malli</span></div>
+              </div>
+            </article>
+
+            <article class="hover-box">
+              <button type="button" class="hover-box-trigger" aria-expanded="false">
+                <span class="box-kicker">02</span>
+                <h3 class="box-title">Kampivalu</h3>
+                <span class="box-hint">Avaa 3D ↗</span>
+              </button>
+              <div class="hover-box-content">
+                <model-viewer id="m2" src="models/kampi.glb" alt="Kampivalu, 3D-malli" camera-controls auto-rotate rotation-per-second="18deg" environment-image="neutral" exposure="1.1" shadow-intensity="1" touch-action="pan-y"></model-viewer>
+
+                <p>Harjoitus pyörähdysmuodoista, pyöristyksistä ja valukappaleen monivaiheisesta parametrisesta mallinnuksesta.</p>
+                <div class="project-meta"><span>SolidWorks</span><span>Revolve &amp; Fillet</span><span>Kurssityö</span></div>
+              </div>
+            </article>
+
+            <article class="hover-box">
+              <button type="button" class="hover-box-trigger" aria-expanded="false">
+                <span class="box-kicker">03</span>
+                <h3 class="box-title">Ohutlevykappale</h3>
+                <span class="box-hint">Avaa 3D ↗</span>
+              </button>
+              <div class="hover-box-content">
+                <model-viewer id="m3" src="models/Ohutlevy2.glb" alt="Ohutlevykappale, 3D-malli" camera-controls auto-rotate rotation-per-second="18deg" environment-image="neutral" exposure="1.1" shadow-intensity="1" touch-action="pan-y"></model-viewer>
+
+                <p>SolidWorks Sheet Metal -harjoitus: taivutussäteet, laipat ja levymäisen rakenteen valmistettavuus.</p>
+                <div class="project-meta"><span>Sheet Metal</span><span>Taivutukset</span><span>Kurssityö</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="minusta" aria-labelledby="about-title">
+        <div><span class="eyebrow">02 / Tekijä</span><h2 id="about-title">Moi, olen <em>Noora.</em></h2></div>
+        <div class="about-copy">
+          <p>Opiskelen konetekniikkaa LAB-ammattikorkeakoulussa Lahdessa. Minua kiinnostaa erityisesti se hetki, kun vaikea ongelma alkaa muuttua piirustukseksi, malliksi tai toimivaksi ratkaisuksi.</p>
+          <p class="small">Tuon tekniseen opiskeluun myös kokemusta asiakaspalvelusta, myymälätyöstä ja hoiva-avustajan työstä. Olen tottunut kysymään, oppimaan nopeasti ja työskentelemään erilaisten ihmisten kanssa.</p>
+          <div class="details">
+            <div class="detail"><h3>Opettelen</h3><p>Teknistä piirtämistä, CAD-mallinnusta, matematiikkaa ja fysiikkaa. Olen kokeillut Onshapea, SolidWorksia ja Pythonia.</p></div>
+            <div class="detail"><h3>Kielet</h3><p>Arabia (äidinkieli), suomi (C1), englanti (C1) ja ruotsi (A2–B1). Opiskelen itsenäisesti kiinan kieltä.</p></div>
+          <div class="detail detail-wide"><h3>Vapaa-ajalla</h3><p>Soitan kitaraa, luen, piirrän ja maalaan sekä kirjoitan omaa romaania. Lisäksi neulon jonkin verran ja pidän pään kirkkaana juoksemalla ja treenaamalla.</p></div>
+          <div class="detail detail-wide">
+  <h3>Tämä portfolio</h3>
+  <p>Suunnittelin ja toteutin tämän sivuston itse puhtaalla HTML:llä, CSS:llä ja JavaScriptillä. Interaktiiviset 3D-mallit on mallinnettu SolidWorksilla ja upotettu selaimeen <code>&lt;model-viewer&gt;</code>-komponentilla.</p>
+</div></div>
+        </div>
+      </section>
+
+    <section class="section now experience" id="kokemus" aria-labelledby="work-title">
+        <div>
+          <span class="eyebrow">03 / Tausta</span>
+          <h2 id="work-title">Työkokemus</h2>
+          <p class="work-description">Vie hiiri numeron päälle tai klikkaa sitä nähdäksesi lisätiedot.</p>
+        </div>
+
+        <div class="exp-stack">
+          <div class="suunnikas-strip" role="region" aria-label="Työkokemus">
+            <article class="suunnikas-card">
+              <button type="button" class="suunnikas-trigger" aria-expanded="false">
+                <span class="suunnikas-num">01</span>
+              </button>
+              <div class="suunnikas-body">
+                <span class="suunnikas-year">2023–24</span>
+                <h3 class="suunnikas-title">Tornion nuorisovaltuusto</h3>
+                <p class="suunnikas-role">Varapuheenjohtaja sekä media ja markkinointi</p>
+                <small class="suunnikas-dates">9/2023–10/2024</small>
+              </div>
+            </article>
+
+            <article class="suunnikas-card">
+              <button type="button" class="suunnikas-trigger" aria-expanded="false">
+                <span class="suunnikas-num">02</span>
+              </button>
+              <div class="suunnikas-body">
+                <span class="suunnikas-year">2023</span>
+                <h3 class="suunnikas-title">Koivukoti</h3>
+                <p class="suunnikas-role">Hoiva-avustaja, vanhustenhoito</p>
+                <small class="suunnikas-dates">6–7/2023</small>
+              </div>
+            </article>
+
+            <article class="suunnikas-card">
+              <button type="button" class="suunnikas-trigger" aria-expanded="false">
+                <span class="suunnikas-num">03</span>
+              </button>
+              <div class="suunnikas-body">
+                <span class="suunnikas-year">2023</span>
+                <h3 class="suunnikas-title">K-Citymarket</h3>
+                <p class="suunnikas-role">Hyllyttäjä</p>
+                <small class="suunnikas-dates">6/2023</small>
+              </div>
+            </article>
+
+            <article class="suunnikas-card">
+              <button type="button" class="suunnikas-trigger" aria-expanded="false">
+                <span class="suunnikas-num">04</span>
+              </button>
+              <div class="suunnikas-body">
+                <span class="suunnikas-year">2023</span>
+                <h3 class="suunnikas-title">Tornion kaupunki</h3>
+                <p class="suunnikas-role">Ulkoaluetyöntekijä</p>
+                <small class="suunnikas-dates">6/2023</small>
+              </div>
+            </article>
+
+            <article class="suunnikas-card">
+              <button type="button" class="suunnikas-trigger" aria-expanded="false">
+                <span class="suunnikas-num">05</span>
+              </button>
+              <div class="suunnikas-body">
+                <span class="suunnikas-year">2022</span>
+                <h3 class="suunnikas-title">Kukkakeidas</h3>
+                <p class="suunnikas-role">Kasvien hoito ja myynti</p>
+                <small class="suunnikas-dates">2–3/2022</small>
+              </div>
+            </article>
+          </div>
+
+          <aside class="reference-card" aria-label="Suosittelija">
+            <span class="reference-star" aria-hidden="true">✦</span>
+            <div class="reference-copy">
+              <span class="reference-label">Suosittelija</span>
+              <p class="reference-name">Moona Uusitalo</p>
+            </div>
+            <span class="reference-meta">Yhteystiedot pyydettäessä</span>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer><span>© 2026 Noora Alkbeeh - CreationsNow</span><a href="mailto:norraed57@gmail.com" class="button">Ota yhteyttä</a></footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
